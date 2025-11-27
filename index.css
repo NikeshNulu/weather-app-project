@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.5s ease;
+}
+
+.container {
+    width: 380px;
+    padding: 25px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 15px;
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.search-box button {
+    padding: 10px;
+    border: none;
+    background: #2d3436;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.gps-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-bottom: 15px;
+    background: #6c5ce7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.weather-box {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.weather-box img {
+    width: 120px;
+}
+
+.forecast-title {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.forecast {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+.card {
+    min-width: 80px;
+    padding: 10px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
